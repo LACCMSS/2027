@@ -3,7 +3,7 @@ hide:
   - navigation
   - toc
   - path
-title: Los Alamos Computational Materials Science Summer School 2026
+title: Los Alamos Computational Materials Science Summer School 2027
 template: home.html
 ---
 
