@@ -29,4 +29,4 @@ title: Lecture Notes
 -  [ML/AI for Materials: Introduction and Overview](assets/Lecture_Data/Ying_Wai_Li/LACCMSS2026_YingWaiLi.pdf){target="_blank"}
 -->
 
-More lecture notes and tutorials will be uploaded during the course of the school.
+Lecture notes and tutorials will be uploaded during the course of the school.
