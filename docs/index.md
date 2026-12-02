@@ -47,10 +47,12 @@ Registration is required for non-LANL participants who will receive a fellowship
 
 ## Topics Include
 * Foundations of Density Functional Theory and Electronic Structure
+* Predicting Materiel Properties
 * The Effect of Electronic Correlations and Many-Body Theory
 * Numerical Approach to the Many-Body Problem
-* Background of Modern Experimental Spectroscopies
-* Materials Informatics and ML/AI for Quantum Materials
+* Mesoscale and continuum approaches
+* Background of Modern Experimental Spectroscopies and Microscopies
+* Materials Informatics and ML/AI 
 
 
 ## How to Apply: [Here](apply.md)
