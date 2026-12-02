@@ -56,16 +56,16 @@ Registration is required for non-LANL participants who will receive a fellowship
 ## How to Apply: [Here](apply.md)
 
 ## Organizers
-* Christopher Lane, Theoretical Division, Los Alamos
-* Roxanne Tutchton, Theoretical Division, Los Alamos
-* Elizabeth Peterson, Theoretical Division, Los Alamos
-* Ying Wai Li, Computing and Artificial Intelligence Division, Los Alamos
-* Andrew Jones, Center for Integrated Nanotechnologies
-* Joshua Leveillee, Computational Physics Division, Los Alamos
-* Christopher Mizzi, National High Magnetic Field Laboratory: Pulsed Field Facility
-* Megan Davis, Theoretical Division, Los Alamos
-* Sabrina Li, Computational Physics Division, Los Alamos
-* Sarah Stangl, Theoretical Design, Los Alamos
+* Christopher Lane, Theoretical Division, Los Alamos National Laboratory
+* Roxanne Tutchton, Theoretical Division, Los Alamos National Laboratory
+* Elizabeth Peterson, Theoretical Division, Los Alamos National Laboratory
+* Ying Wai Li, Computing, Algorithms, and Inference Division, Los Alamos National Laboratory
+* Andrew Jones, Materials Physics and Applications Division, Los Alamos National Laboratory & Center for Integrated Nanotechnologies
+* Joshua Leveillee, Computational Physics Division, Los Alamos National Laboratory
+* Christopher Mizzi, Materials Physics and Applications Division, Los Alamos National Laboratory & National High Magnetic Field Laboratory: Pulsed Field Facility
+* Megan Davis, Theoretical Division, Los Alamos National Laboratory
+* Sabrina Li, Computational Physics Division, Los Alamos National Laboratory
+* Sarah Stangl, Theoretical Design Division, Los Alamos National Laboratory
 
 
 
