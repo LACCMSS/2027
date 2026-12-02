@@ -8,7 +8,9 @@ title: Schedule
 
 ## Overview of Program
 
-Coming Soon...
+<p align="center">
+  <img src="../assets/images/Schedule_Overview.png" />
+</p>
 
 <!-- 
 
