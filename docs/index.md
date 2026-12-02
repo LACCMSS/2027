@@ -50,7 +50,8 @@ Registration is required for non-LANL participants who will receive a fellowship
 * Predicting Materiel Properties
 * The Effect of Electronic Correlations and Many-Body Theory
 * Numerical Approach to the Many-Body Problem
-* Mesoscale and continuum approaches
+* Mesoscale and Continuum Approaches
+* Multiphysics Methods
 * Background of Modern Experimental Spectroscopies and Microscopies
 * Materials Informatics and ML/AI 
 
