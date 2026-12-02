@@ -28,7 +28,7 @@ This school is open to theoretical, computational, and experimental science stud
 
 We note that both US citizens and non-US citizens are eligible to apply (citizenship is not a requirement).
 
-Registration is required for non-LANL participants who will receive a fellowship stipend to cover living expenses and travel.
+Students will receive a fellowship stipend ($10k - $20k) to cover living expenses and travel.
 
 <p class="pos_fixed"><img src="assets/images/sponsors.png" width="55%" height="55%"></p>
 
@@ -44,6 +44,7 @@ Registration is required for non-LANL participants who will receive a fellowship
 | Check-in | June 6, 2027 |
 | LACMS<sup>3</sup> Summer School | June 7 - August 13, 2027 |
 
+\* All dates and times are giving in Mountain Time.
 
 ## Topics Include
 * Foundations of Density Functional Theory and Electronic Structure
