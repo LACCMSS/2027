@@ -33,7 +33,7 @@ Registration is required for non-LANL participants who will receive a fellowship
 <p class="pos_fixed"><img src="assets/images/sponsors.png" width="55%" height="55%"></p>
 
 
-<strong style="color:red;">All LANL students, postdocs, and staff who are currently on-site do not need to register and are welcome to attend the entire program or individual lectures of interest.</strong>
+<strong style="color:black;">All LANL students, postdocs, and staff who are currently on-site do not need to register and are welcome to attend the entire program or individual lectures of interest.</strong>
 
 ## Important Dates:
 |       | Date |
