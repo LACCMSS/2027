@@ -47,7 +47,7 @@ Registration is required for non-LANL participants who will receive a fellowship
 
 ## Topics Include
 * Foundations of Density Functional Theory and Electronic Structure
-* Predicting Materiel Properties
+* Material Property Prediction
 * The Effect of Electronic Correlations and Many-Body Theory
 * Numerical Approach to the Many-Body Problem
 * Mesoscale and Continuum Approaches
