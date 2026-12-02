@@ -6,7 +6,7 @@ title: Schedule
 ---
 
 
-## Overview of Program
+## Program Schedule Overview
 
 <p align="center">
   <img src="../assets/images/Schedule_Overview.png" />
