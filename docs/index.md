@@ -28,7 +28,7 @@ This school is open to theoretical, computational, and experimental science stud
 
 We note that both US citizens and non-US citizens are eligible to apply (citizenship is not a requirement).
 
-Students will receive a fellowship stipend ($10k - $20k) to cover living expenses and travel.
+Students will receive a fellowship stipend ($15k - $20k) to cover living expenses and travel.
 
 <p class="pos_fixed"><img src="assets/images/sponsors.png" width="55%" height="55%"></p>
 
