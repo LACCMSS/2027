@@ -18,9 +18,9 @@ An increasing number of modern applications of physics, chemistry, materials sci
 
 The Los Alamos Computational Materials Science Summer School is an immersive ten-week program that aims to expose students to modern and emerging theoretical and experimental techniques, as well as their application to problems in the physical sciences and engineering. This summer school includes pedagogical lectures and one-on-one mentoring from Los Alamos National Laboratory (LANL) staff scientists who are conducting cutting-edge condensed matter physics, quantum chemistry, and materials science research.
 
-Lectures will cover (i) the background quantum mechanical and many-body theory necessary to understand modern computational methods, (ii) introduce emerging material informatics and ML/AI tools, and (iii) in-depth tutorials on key experimental techniques, along with their theoretical underpinnings. Topics will be presented in a logical sequence to ensure all students are on the same footing. Lectures will be given by world-leading experts from academia and national laboratories in condensed matter, quantum chemistry, and material science.
+Lectures will cover (i) the background quantum mechanical and many-body theory necessary to understand modern computational methods, (ii) introduce emerging materials informatics and ML/AI tools, and (iii) in-depth tutorials on key experimental techniques, along with their theoretical underpinnings. Topics will be presented in a logical sequence to ensure all students are on the same footing. Lectures will be given by world-leading experts from academia and national laboratories in condensed matter, quantum chemistry, and materials science.
 
-Extensive hands-on training via a research project in computational material science will be an integral part of the school. Each student will be paired with a LANL mentor who will propose project topics and provide guidance. Each project will involve hands-on theoretical and/or computational work and use of the LANL High Performance Computing facility. *If time permits*, the students will begin preparing their results for publication.
+Extensive hands-on training via a research project in computational materials science will be an integral part of the school. Each student will be paired with a LANL mentor who will propose project topics and provide guidance. Each project will involve hands-on theoretical and/or computational work and use of the LANL High Performance Computing facility. *If time permits*, the students will begin preparing their results for publication.
 
 Additionally, the students will visit three user facilities to show how the techniques learned in the classroom translate to real scientific problems. 
 
@@ -50,7 +50,7 @@ Registration is required for non-LANL participants who will receive a fellowship
 * The Effect of Electronic Correlations and Many-Body Theory
 * Numerical Approach to the Many-Body Problem
 * Background of Modern Experimental Spectroscopies
-* Material Informatics and ML/AI for Quantum Materials
+* Materials Informatics and ML/AI for Quantum Materials
 
 
 ## How to Apply: [Here](apply.md)
